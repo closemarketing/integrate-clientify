@@ -3,7 +3,7 @@ Contributors: closemarketing, davidperez, sacrajaimez
 Tags: custom-admin
 Donate link: https://close.marketing/go/donate/
 Requires at least: 4.0
-Tested up to: 5.9
+Tested up to: 7.2
 Stable tag: 0.5.0
 Version: 0.5.0
 License: GPLv2 or later
